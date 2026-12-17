@@ -1,0 +1,9 @@
+*.o
+/client
+/server
+/a.out
+.env
+.env.*
+!.env.example
+*.key
+*.pem
